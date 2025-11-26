@@ -7,4 +7,5 @@ from datasets import load_dataset
 dataset = load_dataset("jspr/symbolic-jazz-standards")
 
 # 2. Afficher un exemple pour voir ce qu'il y a dedans
-print("Premier exemple :", dataset["train"][0])
+# print("Premier exemple :", dataset["train"][0])
+print(dataset["train"].features)
